@@ -1,0 +1,8 @@
+config/rsa*
+
+# SonarQube Scanner Files
+.scannerwork/
+
+.env
+.idea/
+.tmp/
